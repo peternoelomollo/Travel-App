@@ -1,0 +1,184 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,body{height:100%;overflow-x: hidden;}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  color: #fff;
+  background: linear-gradient(180deg, rgba(1, 10, 94, 0.918) 10%, rgba(2, 3, 27, 0.932)80%);
+  line-height: 1.6;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 60px;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 1.2em;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+  color: #ff4c29;
+}
+
+/* Hero Section */
+.hero {
+  background: url('/public/images/car_215707a4-0869-4a78-9bec-8355ef5225d9_640_0.jpg') no-repeat center center/cover;
+  height: 100vh;
+  position: relative;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  padding: 150px 60px 60px;
+}
+
+.hero-content h1 {
+  font-size: 70px;
+  font-weight: 900;
+  margin-bottom: 40px;
+}
+
+.hero-boxes {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.hero-boxes .box {
+  flex: 1;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 20px;
+  border-left: 3px solid #ff4c29;
+}
+
+.hero-boxes .box a {
+  display: inline-block;
+  margin-top: 10px;
+  color: #ff4c29;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Tours Section */
+.tours {
+  padding: 80px 60px;
+  background: linear-gradient (rgba(1, 1, 46, 0.932) 10%, rgba(0, 23, 34, 0.897) 80%);
+  text-align: center;
+}
+
+.tours h2 {
+  font-size: 26px;
+  margin-bottom: 40px;
+}
+
+.tour-cards {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.tour-card {
+  background-color: #010318;
+  padding: 20px;
+  width: 220px;
+}
+
+.img-placeholder {
+  background-color: #b0e9eb;
+  width: 100%;
+  height: 160px;
+  margin-bottom: 15px;
+}
+
+/* Inspire Section */
+.inspire {
+  padding: 80px 60px;
+  background: linear-gradient(to top, #080124, #08001b);
+}
+
+.inspire-text h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.video-button {
+  display: inline-block;
+  color: #fff;
+  background-color: #ff4c29;
+  padding: 10px 20px;
+  text-decoration: none;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.inspire-videos {
+  display: flex;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.video-thumb {
+  background-color: #96f0fc;
+  height: 180px;
+  flex: 1;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero-content h1 {
+    font-size: 50px;
+  }
+
+  .hero-boxes {
+    flex-direction: column;
+  }
+
+  .tour-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .inspire-videos {
+    flex-direction: column;
+  }
+  .hero ul {
+    display: none;
+  }
+}
+
